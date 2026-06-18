@@ -8,7 +8,7 @@ export default class LoginPage extends BasePage {
   constructor(page: Page) {
     super(page);
   }
-
+// added for checking purpose
   emailInput() {
     return (this.page as any).getByLabel('Email') || this.locator('input[name="email"]');
   }
