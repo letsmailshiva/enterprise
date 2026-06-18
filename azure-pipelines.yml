@@ -1,0 +1,28 @@
+trigger:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+  - task: NodeTool@0
+    inputs:
+      versionSpec: '18.x'
+    displayName: 'Use Node.js'
+
+  - script: |
+      npm ci
+      npx playwright install --with-deps
+    displayName: 'Install dependencies and Playwright'
+
+  - script: npm test
+    displayName: 'Run tests'
+
+  - task: PublishBuildArtifacts@1
+    inputs:
+      pathToPublish: 'reports/html'
+      artifactName: 'playwright-report'
+      publishLocation: 'Container'
+    displayName: 'Publish Playwright report'

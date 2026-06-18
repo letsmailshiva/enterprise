@@ -1,0 +1,6 @@
+{
+  "users": [
+    { "name": "Auto User", "email": "auto.user@example.com", "password": "Password123!" },
+    { "name": "Admin", "email": "admin@example.com", "password": "AdminPass123!" }
+  ]
+}

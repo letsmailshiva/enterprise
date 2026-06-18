@@ -1,0 +1,31 @@
+# Node
+node_modules/
+
+# Playwright artifacts
+artifacts/
+reports/
+allure-report/
+allure-results/
+playwright-report/
+
+# Logs
+logs/
+*.log
+
+# Build
+dist/
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
